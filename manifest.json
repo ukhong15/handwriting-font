@@ -1,0 +1,15 @@
+{
+  "name": "손글씨 폰트 만들기",
+  "short_name": "손글씨 폰트",
+  "description": "내 손글씨를 칸마다 따라 쓰면 한글 11,172자 TTF 폰트를 만들어 주는 앱",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e0442c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
